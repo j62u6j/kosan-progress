@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">新竹科學園區三期（科三）進度追蹤</title>
-  <desc id="desc">科三正式決議原則支持，但須五類修正補充後再提會，尚非通過。</desc>
+  <desc id="desc">縣府表示科三已於11月24日補正函報國土署，目前排審中，尚非通過。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#102f2a"/>
@@ -19,8 +19,8 @@
   <text x="72" y="184" fill="#b8e0cb" font-size="25" font-weight="900" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">新竹縣政府官方公開資料彙整</text>
   <text x="72" y="276" fill="#ffffff" font-size="72" font-weight="900" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">新竹科學園區三期</text>
   <text x="72" y="366" fill="#ffffff" font-size="72" font-weight="900" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">進度追蹤</text>
-  <text x="72" y="438" fill="#e8fff1" font-size="30" font-weight="800" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">目前階段：大會討論後待縣府補正</text>
-  <text x="72" y="486" fill="rgba(255,255,255,0.82)" font-size="25" font-weight="700" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">正式紀錄已取得｜五類補正後再提會，尚非通過</text>
+  <text x="72" y="438" fill="#e8fff1" font-size="30" font-weight="800" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">目前階段：縣府已函報，待中央排審</text>
+  <text x="72" y="486" fill="rgba(255,255,255,0.82)" font-size="25" font-weight="700" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">115.11.24 函報｜排審不等於正式排會或通過</text>
   <g transform="translate(72 535)">
     <rect width="220" height="50" rx="25" fill="#ffffff"/>
     <text x="110" y="33" fill="#15312d" text-anchor="middle" font-size="22" font-weight="900" font-family="'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif">查看最新進度</text>
